@@ -46,7 +46,7 @@ R2 score:  0.48611111111111116
 
 
 dt.predict([[5,6]])
-
+```
 ## Output:
 <img width="1287" height="391" alt="Screenshot 2026-11-28 205306" src="https://github.com/user-attachments/assets/34045d09-da7d-48ab-88d7-a9a4f725ffe3" />
 <img width="1082" height="187" alt="Screenshot 2026-11-28 205330" src="https://github.com/user-attachments/assets/787b3a61-f4f9-4cc7-a295-6dcc64576a4c" />
